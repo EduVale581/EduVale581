@@ -1,7 +1,3 @@
-<!-- README de perfil para github.com/EduVale581
-     Cómo usarlo: crea un repo público llamado exactamente "EduVale581",
-     pega este archivo como README.md y reemplaza lo que está entre [corchetes]. -->
-
 # Hola, soy Eduardo 👋
 
 **Desarrollador Full Stack** · Backend, microservicios y APIs · Chile 🇨🇱
@@ -10,10 +6,10 @@ Construyo APIs y sistemas backend con **Go, Java (Spring Boot) y Node.js**, y fr
 Me interesa la arquitectura de software: Clean Architecture, microservicios, API Gateways y despliegue con Docker.
 [Opcional: También diseño talleres y material práctico para enseñar desarrollo web y arquitectura.]
 
-- 🔭 Ahora mismo trabajo en: [proyecto / empresa]
-- 🌱 Estoy aprendiendo: [ej. Kubernetes, Elasticsearch, observabilidad]
+- 🔭 Ahora mismo trabajo en: IMED
+- 🌱 Estoy aprendiendo: IA Generativa
 - 💬 Pregúntame sobre: APIs REST, Go + Fiber, Spring Boot, arquitectura por capas
-- 📫 Contacto: [tu email] · [LinkedIn](https://www.linkedin.com/in/[tu-usuario])
+- 📫 Contacto: eduardo.valenzuela1999@outlook.com · [LinkedIn](https://www.linkedin.com/in/eduardo-valenzuela-acevedo-87998220b)
 
 ---
 
